@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-h3altangle"
+description = "The same moment of a clip from a second camera with MiniMax H3 (siraxe's split-screen trick): a wide masked canvas, the split-screen prompt, and the views cut back apart. Stock sampling, no model patches."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/CCpt5/ComfyUI-H3AltAngle"
+
+# To publish on the Comfy Registry, add your publisher id:
+# [tool.comfy]
+# PublisherId = "<your publisher id>"
+# DisplayName = "H3 Alt Angle"
